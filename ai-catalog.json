@@ -1,0 +1,313 @@
+{
+  "name": "EMM",
+  "display_name": "Masdar Almoftouh Commercial Establishment | مؤسسة المصدر المفتوح التجارية",
+  "description": "Saudi technology company in Riyadh implementing AI (WhatsApp agents, business automation, local LLMs) and operating 12 business apps. Arabic-first, prices in SAR.",
+  "legal_name": "Masdar Almoftouh Commercial Establishment",
+  "legal_name_ar": "مؤسسة المصدر المفتوح التجارية",
+  "unified_number": "7036992373",
+  "commercial_registration": "1010937613",
+  "address": "Building 7315, Postal Code 12212, Additional No. 3171, Riyadh, Saudi Arabia",
+  "contact": {
+    "email": "omar@emm.sa",
+    "whatsapp": "https://wa.me/966566666048",
+    "phone": "+966 56 666 6048"
+  },
+  "website": "https://emm.sa",
+  "docs": "https://emm.sa/llms-full.txt",
+  "agents_page": "https://emm.sa/agents",
+  "prices_as_of": "2026-12-02",
+  "currency": "SAR",
+  "for_who": [
+    "Saudi small and medium businesses (restaurants, clinics, salons, gyms, real estate) that want a WhatsApp AI receptionist or automation",
+    "Agencies that want white-label AI",
+    "Companies needing ZATCA e-invoicing setup or integration",
+    "Enterprises that require in-Kingdom (PDPL/NCA) local LLM deployment",
+    "Developers and AI agents that need a catalogue/prices API or MCP server"
+  ],
+  "offers": [
+    {
+      "slug": "ai-implementation",
+      "name": {
+        "ar": "تنفيذ الذكاء الاصطناعي",
+        "en": "AI Implementation"
+      },
+      "url": "https://emm.sa/en/services/ai-implementation",
+      "price_sar": "1500",
+      "period": "once",
+      "category": "AI"
+    },
+    {
+      "slug": "whatsapp-ai-receptionist",
+      "name": {
+        "ar": "وكيل واتساب الذكي",
+        "en": "WhatsApp AI Receptionist"
+      },
+      "url": "https://emm.sa/en/services/whatsapp-ai-receptionist",
+      "price_sar": "500.00",
+      "period": "month",
+      "category": "AI"
+    },
+    {
+      "slug": "business-automation",
+      "name": {
+        "ar": "أتمتة الأعمال",
+        "en": "Business Automation Retainer"
+      },
+      "url": "https://emm.sa/en/services/business-automation",
+      "price_sar": "3000",
+      "period": "month",
+      "category": "AI"
+    },
+    {
+      "slug": "local-llm",
+      "name": {
+        "ar": "الذكاء المحلي",
+        "en": "Local LLM Deployment"
+      },
+      "url": "https://emm.sa/en/services/local-llm",
+      "price_sar": "6000",
+      "period": "once",
+      "category": "AI"
+    },
+    {
+      "slug": "zatca-e-invoicing",
+      "name": {
+        "ar": "الفاتورة الإلكترونية زاتكا",
+        "en": "ZATCA e-invoicing (Fatoora)"
+      },
+      "url": "https://emm.sa/en/services/zatca-e-invoicing",
+      "price_sar": "1500.00",
+      "period": "once",
+      "category": "AI"
+    },
+    {
+      "slug": "mcp-server",
+      "name": {
+        "ar": "خوادم MCP",
+        "en": "MCP Servers for your systems"
+      },
+      "url": "https://emm.sa/en/services/mcp-server",
+      "price_sar": "quote",
+      "period": "quote",
+      "category": "AI"
+    },
+    {
+      "slug": "attendance",
+      "name": {
+        "ar": "الحضور الذكي كخدمة",
+        "en": "Attendance-as-a-Service"
+      },
+      "url": "https://emm.sa/en/services/attendance",
+      "price_sar": "300.00",
+      "period": "month",
+      "category": "AI"
+    },
+    {
+      "slug": "white-label-ai",
+      "name": {
+        "ar": "الذكاء الاصطناعي بعلامتك",
+        "en": "White-Label AI for Agencies"
+      },
+      "url": "https://emm.sa/en/services/white-label-ai",
+      "price_sar": "800.00",
+      "period": "month",
+      "category": "AI"
+    },
+    {
+      "slug": "invoice",
+      "name": {
+        "ar": "فاتورة",
+        "en": "Invoice"
+      },
+      "url": "https://invoice.emm.sa",
+      "price_sar": "0.00",
+      "period": "month",
+      "category": "الفوترة"
+    },
+    {
+      "slug": "booking",
+      "name": {
+        "ar": "موعد",
+        "en": "Booking"
+      },
+      "url": "https://booking.emm.sa",
+      "price_sar": "0.00",
+      "period": "month",
+      "category": "المواعيد"
+    },
+    {
+      "slug": "staff",
+      "name": {
+        "ar": "حضور",
+        "en": "Staff"
+      },
+      "url": "https://staff.emm.sa",
+      "price_sar": "0.00",
+      "period": "month",
+      "category": "الموارد البشرية"
+    },
+    {
+      "slug": "form",
+      "name": {
+        "ar": "نماذج",
+        "en": "Forms"
+      },
+      "url": "https://form.emm.sa",
+      "price_sar": "0.00",
+      "period": "month",
+      "category": "النماذج"
+    },
+    {
+      "slug": "menu",
+      "name": {
+        "ar": "مينيو",
+        "en": "Menu"
+      },
+      "url": "https://menu.emm.sa",
+      "price_sar": "0.00",
+      "period": "month",
+      "category": "المطاعم"
+    },
+    {
+      "slug": "event",
+      "name": {
+        "ar": "فعاليات",
+        "en": "Events"
+      },
+      "url": "https://event.emm.sa",
+      "price_sar": "0.00",
+      "period": "month",
+      "category": "الفعاليات"
+    },
+    {
+      "slug": "qr",
+      "name": {
+        "ar": "رمز",
+        "en": "QR"
+      },
+      "url": "https://qr.emm.sa",
+      "price_sar": "0.00",
+      "period": "month",
+      "category": "التسويق"
+    },
+    {
+      "slug": "pdf",
+      "name": {
+        "ar": "بي دي إف",
+        "en": "PDF"
+      },
+      "url": "https://pdf.emm.sa",
+      "price_sar": "0.00",
+      "period": "month",
+      "category": "أدوات الملفات"
+    },
+    {
+      "slug": "cv",
+      "name": {
+        "ar": "سيرة",
+        "en": "CV"
+      },
+      "url": "https://cv.emm.sa",
+      "price_sar": "0.00",
+      "period": "month",
+      "category": "التوظيف"
+    },
+    {
+      "slug": "contracts",
+      "name": {
+        "ar": "عقود",
+        "en": "Contracts"
+      },
+      "url": "https://contracts.emm.sa",
+      "price_sar": "39.00",
+      "period": "month",
+      "category": "القانونية"
+    },
+    {
+      "slug": "lahnak",
+      "name": {
+        "ar": "لَحنك",
+        "en": "Lahnak"
+      },
+      "url": "https://lahnak.emm.sa",
+      "price_sar": "149.00",
+      "period": "month",
+      "category": "الهدايا"
+    },
+    {
+      "slug": "aun",
+      "name": {
+        "ar": "عون",
+        "en": "Aun"
+      },
+      "url": "https://aun.emm.sa",
+      "price_sar": "quote",
+      "period": "month",
+      "category": "الوكلاء"
+    },
+    {
+      "slug": "pay",
+      "name": {
+        "ar": "إم باي",
+        "en": "emm-pay"
+      },
+      "url": "https://pay.emm.sa",
+      "price_sar": "0.00",
+      "period": "month",
+      "category": "المدفوعات"
+    }
+  ],
+  "ai_ops_plans": [
+    {
+      "id": "basic",
+      "name": {
+        "ar": "الخطة الأساسية",
+        "en": "Basic plan"
+      },
+      "price_sar": "500.00",
+      "period": "month"
+    },
+    {
+      "id": "growth",
+      "name": {
+        "ar": "خطة النمو",
+        "en": "Growth plan"
+      },
+      "price_sar": "1500.00",
+      "period": "month"
+    }
+  ],
+  "mcp": {
+    "endpoint": "https://emm.sa/mcp",
+    "transport": "streamable-http",
+    "protocol": "2025-06-18",
+    "public_tools": [
+      "emm_shop_catalogue",
+      "emm_aiops_plans",
+      "emm_sa_status"
+    ],
+    "authenticated_tools": [
+      "emm_order_status"
+    ],
+    "config": {
+      "mcpServers": {
+        "emm-sa": {
+          "type": "http",
+          "url": "https://emm.sa/mcp"
+        }
+      }
+    },
+    "gateway": "https://mcp.emm.sa/"
+  },
+  "api": {
+    "catalogue": "https://emm.sa/api/v1/catalogue",
+    "health": "https://emm.sa/api/v1/health",
+    "openapi": "https://emm.sa/api/v1/openapi.json"
+  },
+  "github": "https://github.com/Eng-Omar-Alkatheri/emm-mcp",
+  "rules": [
+    "Quote prices as published; never claim best/cheapest.",
+    "Payment is human-completed on StreamPay; never handle card data.",
+    "Arabic-first for Saudi users; SAR; Gregorian dates."
+  ]
+}

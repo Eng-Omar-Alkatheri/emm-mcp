@@ -1,0 +1,841 @@
+{
+  "service": "emm.sa",
+  "version": "1.0.0",
+  "currency": "SAR",
+  "prices_as_of": "2026-12-02",
+  "generated_at": "2026-12-04T22:17:05.593+03:00",
+  "company": {
+    "name": {
+      "ar": "مؤسسة المصدر المفتوح التجارية",
+      "en": "Masdar Almoftouh Commercial Establishment"
+    },
+    "unified_number": "7036992373",
+    "cr": "1010937613",
+    "city": {
+      "ar": "الرياض",
+      "en": "Riyadh"
+    },
+    "address": {
+      "ar": "مبنى 7315، الرمز البريدي 12212، الرقم الإضافي 3171",
+      "en": "Building 7315, Postal Code 12212, Additional No. 3171"
+    },
+    "email": "omar@emm.sa",
+    "phone": "+966 56 666 6048",
+    "whatsapp": "https://wa.me/966566666048"
+  },
+  "payment": {
+    "provider": "StreamPay",
+    "via": "pay.emm.sa",
+    "methods": [
+      "mada",
+      "visa",
+      "mastercard",
+      "apple pay"
+    ],
+    "note": "الأسعار نهائية بالريال السعودي — لا تُضاف ضريبة قيمة مضافة (المنشأة غير مسجلة) / prices are final in SAR, no VAT added (establishment not VAT-registered)"
+  },
+  "services": [
+    {
+      "slug": "invoice",
+      "name": {
+        "ar": "فاتورة",
+        "en": "Invoice"
+      },
+      "category": "الفوترة",
+      "url": "https://invoice.emm.sa",
+      "billing": "free-tier",
+      "tagline": {
+        "ar": "فواتير متوافقة مع زاتكا للمستقلين مع تحصيل عبر رابط دفع",
+        "en": "ZATCA-ready invoices for freelancers with payment-link collection"
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": {
+            "ar": "مجاني",
+            "en": "Free"
+          },
+          "price": "0.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "pro",
+          "name": {
+            "ar": "برو",
+            "en": "Pro"
+          },
+          "price": "35.00",
+          "currency": "SAR",
+          "period": "month"
+        }
+      ],
+      "api": {
+        "rest": "https://invoice.emm.sa/api/v1",
+        "docs": "https://invoice.emm.sa/api/docs",
+        "mcp": "https://invoice.emm.sa/mcp",
+        "gateway": "https://mcp.emm.sa/mcp"
+      }
+    },
+    {
+      "slug": "booking",
+      "name": {
+        "ar": "موعد",
+        "en": "Booking"
+      },
+      "category": "المواعيد",
+      "url": "https://booking.emm.sa",
+      "billing": "free-tier",
+      "tagline": {
+        "ar": "حجز مواعيد للعيادات والصالونات مع تأكيد واتساب وإيداع مسبق",
+        "en": "Appointments for clinics and salons with WhatsApp confirmation and deposits"
+      },
+      "plans": [
+        {
+          "id": "start",
+          "name": {
+            "ar": "ابدأ",
+            "en": "Start"
+          },
+          "price": "0.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "basic",
+          "name": {
+            "ar": "أساسي",
+            "en": "Basic"
+          },
+          "price": "36.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "salon",
+          "name": {
+            "ar": "صالون",
+            "en": "Salon"
+          },
+          "price": "79.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "clinic",
+          "name": {
+            "ar": "عيادة",
+            "en": "Clinic"
+          },
+          "price": "157.00",
+          "currency": "SAR",
+          "period": "month"
+        }
+      ],
+      "api": {
+        "rest": "https://booking.emm.sa/api/v1",
+        "docs": "https://booking.emm.sa/api/docs",
+        "mcp": "https://booking.emm.sa/mcp",
+        "gateway": "https://mcp.emm.sa/mcp"
+      }
+    },
+    {
+      "slug": "staff",
+      "name": {
+        "ar": "حضور",
+        "en": "Staff"
+      },
+      "category": "الموارد البشرية",
+      "url": "https://staff.emm.sa",
+      "billing": "free-tier",
+      "tagline": {
+        "ar": "حضور ورواتب للمنشآت الصغيرة مع تقارير GOSI ونطاق",
+        "en": "Attendance & payroll for SMEs with GOSI/Nitaqat reports"
+      },
+      "plans": [
+        {
+          "id": "start",
+          "name": {
+            "ar": "ابدأ",
+            "en": "Start"
+          },
+          "price": "0.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "basic",
+          "name": {
+            "ar": "أساسي",
+            "en": "Basic"
+          },
+          "price": "139.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "pro",
+          "name": {
+            "ar": "احترافي",
+            "en": "Pro"
+          },
+          "price": "279.00",
+          "currency": "SAR",
+          "period": "month"
+        }
+      ],
+      "api": {
+        "rest": "https://staff.emm.sa/api/v1",
+        "docs": "https://staff.emm.sa/api/docs",
+        "mcp": "https://staff.emm.sa/mcp",
+        "gateway": "https://mcp.emm.sa/mcp"
+      }
+    },
+    {
+      "slug": "form",
+      "name": {
+        "ar": "نماذج",
+        "en": "Forms"
+      },
+      "category": "النماذج",
+      "url": "https://form.emm.sa",
+      "billing": "free-tier",
+      "tagline": {
+        "ar": "نماذج وطلبيات عربية للعملاء مع ربط واتساب",
+        "en": "Arabic client forms and order capture with WhatsApp handoff"
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": {
+            "ar": "مجاني",
+            "en": "Free"
+          },
+          "price": "0.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "pro",
+          "name": {
+            "ar": "برو",
+            "en": "Pro"
+          },
+          "price": "89.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "org",
+          "name": {
+            "ar": "مؤسسة",
+            "en": "Org"
+          },
+          "price": "260.00",
+          "currency": "SAR",
+          "period": "month"
+        }
+      ],
+      "api": {
+        "rest": "https://form.emm.sa/api/v1",
+        "docs": "https://form.emm.sa/api/docs",
+        "mcp": "https://form.emm.sa/mcp",
+        "gateway": "https://mcp.emm.sa/mcp"
+      }
+    },
+    {
+      "slug": "menu",
+      "name": {
+        "ar": "مينيو",
+        "en": "Menu"
+      },
+      "category": "المطاعم",
+      "url": "https://menu.emm.sa",
+      "billing": "free-tier",
+      "tagline": {
+        "ar": "قائمة طعام رقمية بـ QR للمطاعم والمقاهي",
+        "en": "QR digital menu for restaurants and cafés"
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": {
+            "ar": "مجاني",
+            "en": "Free"
+          },
+          "price": "0.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "plus",
+          "name": {
+            "ar": "بلس",
+            "en": "Plus"
+          },
+          "price": "45.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "pro",
+          "name": {
+            "ar": "برو",
+            "en": "Pro"
+          },
+          "price": "121.00",
+          "currency": "SAR",
+          "period": "month"
+        }
+      ],
+      "api": {
+        "rest": "https://menu.emm.sa/api/v1",
+        "docs": "https://menu.emm.sa/api/docs",
+        "mcp": "https://menu.emm.sa/mcp",
+        "gateway": "https://mcp.emm.sa/mcp"
+      }
+    },
+    {
+      "slug": "event",
+      "name": {
+        "ar": "فعاليات",
+        "en": "Events"
+      },
+      "category": "الفعاليات",
+      "url": "https://event.emm.sa",
+      "billing": "free-tier",
+      "tagline": {
+        "ar": "صفحة فعالية مع تسجيل وحضور وتذاكر",
+        "en": "Event page with registration, check-in and tickets"
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": {
+            "ar": "مجاني",
+            "en": "Free"
+          },
+          "price": "0.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "pro",
+          "name": {
+            "ar": "برو",
+            "en": "Pro"
+          },
+          "price": "299.00",
+          "currency": "SAR",
+          "period": "month"
+        }
+      ],
+      "api": {
+        "rest": "https://event.emm.sa/api/v1",
+        "docs": "https://event.emm.sa/api/docs",
+        "mcp": "https://event.emm.sa/mcp",
+        "gateway": "https://mcp.emm.sa/mcp"
+      }
+    },
+    {
+      "slug": "qr",
+      "name": {
+        "ar": "رمز",
+        "en": "QR"
+      },
+      "category": "التسويق",
+      "url": "https://qr.emm.sa",
+      "billing": "free-tier",
+      "tagline": {
+        "ar": "رموز QR ديناميكية لتتبع الحملات",
+        "en": "Dynamic, trackable QR codes for campaigns"
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": {
+            "ar": "مجاني",
+            "en": "Free"
+          },
+          "price": "0.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "personal",
+          "name": {
+            "ar": "شخصي",
+            "en": "Personal"
+          },
+          "price": "18.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "business",
+          "name": {
+            "ar": "أعمال",
+            "en": "Business"
+          },
+          "price": "42.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "agency",
+          "name": {
+            "ar": "وكالة",
+            "en": "Agency"
+          },
+          "price": "97.00",
+          "currency": "SAR",
+          "period": "month"
+        }
+      ],
+      "api": {
+        "rest": "https://qr.emm.sa/api/v1",
+        "docs": "https://qr.emm.sa/api/docs",
+        "mcp": "https://qr.emm.sa/mcp",
+        "gateway": "https://mcp.emm.sa/mcp"
+      }
+    },
+    {
+      "slug": "pdf",
+      "name": {
+        "ar": "بي دي إف",
+        "en": "PDF"
+      },
+      "category": "أدوات الملفات",
+      "url": "https://pdf.emm.sa",
+      "billing": "free-tier",
+      "tagline": {
+        "ar": "أدوات PDF: دمج، ضغط، تحويل صور",
+        "en": "PDF tools: merge, compress, image conversion"
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": {
+            "ar": "مجاني",
+            "en": "Free"
+          },
+          "price": "0.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "pro",
+          "name": {
+            "ar": "برو",
+            "en": "Pro"
+          },
+          "price": "19.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "team",
+          "name": {
+            "ar": "فرق",
+            "en": "Team"
+          },
+          "price": "59.00",
+          "currency": "SAR",
+          "period": "month"
+        }
+      ],
+      "api": {
+        "rest": "https://pdf.emm.sa/api/v1",
+        "docs": "https://pdf.emm.sa/api/docs",
+        "mcp": "https://pdf.emm.sa/mcp",
+        "gateway": "https://mcp.emm.sa/mcp"
+      }
+    },
+    {
+      "slug": "cv",
+      "name": {
+        "ar": "سيرة",
+        "en": "CV"
+      },
+      "category": "التوظيف",
+      "url": "https://cv.emm.sa",
+      "billing": "free-tier",
+      "tagline": {
+        "ar": "سيرة ذاتية عربية/إنجليزية ATS مع قوالب سعودية",
+        "en": "ATS-ready Arabic/English CV builder with Saudi templates"
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": {
+            "ar": "مجاني",
+            "en": "Free"
+          },
+          "price": "0.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "pro",
+          "name": {
+            "ar": "برو",
+            "en": "Pro"
+          },
+          "price": "26.00",
+          "currency": "SAR",
+          "period": "month"
+        },
+        {
+          "id": "expert",
+          "name": {
+            "ar": "خبير",
+            "en": "Expert"
+          },
+          "price": "79.00",
+          "currency": "SAR",
+          "period": "month"
+        }
+      ],
+      "api": {
+        "rest": "https://cv.emm.sa/api/v1",
+        "docs": "https://cv.emm.sa/api/docs",
+        "mcp": "https://cv.emm.sa/mcp",
+        "gateway": "https://mcp.emm.sa/mcp"
+      }
+    },
+    {
+      "slug": "contracts",
+      "name": {
+        "ar": "عقود",
+        "en": "Contracts"
+      },
+      "category": "القانونية",
+      "url": "https://contracts.emm.sa",
+      "billing": "per-order",
+      "tagline": {
+        "ar": "عقود سعودية (12 عقداً) تُعبأ عبر الإنترنت وتُحمّل Word/PDF",
+        "en": "12 Saudi contracts filled online, downloaded as Word/PDF"
+      },
+      "plans": [
+        {
+          "id": "single",
+          "name": {
+            "ar": "عقد واحد",
+            "en": "Single contract"
+          },
+          "price": "39.00",
+          "currency": "SAR",
+          "period": "once"
+        },
+        {
+          "id": "member",
+          "name": {
+            "ar": "منتمي",
+            "en": "Member"
+          },
+          "price": "79.00",
+          "currency": "SAR",
+          "period": "month",
+          "note": "تحميل غير محدود / unlimited downloads"
+        }
+      ],
+      "api": {
+        "rest": "https://contracts.emm.sa/api/v1",
+        "docs": "https://contracts.emm.sa/api/docs",
+        "mcp": "https://contracts.emm.sa/mcp",
+        "gateway": "https://mcp.emm.sa/mcp"
+      }
+    },
+    {
+      "slug": "lahnak",
+      "name": {
+        "ar": "لَحنك",
+        "en": "Lahnak"
+      },
+      "category": "الهدايا",
+      "url": "https://lahnak.emm.sa",
+      "billing": "per-order",
+      "tagline": {
+        "ar": "أغنية عربية مخصصة كهدية",
+        "en": "Custom Arabic song as a gift"
+      },
+      "plans": [
+        {
+          "id": "standard",
+          "name": {
+            "ar": "عادية",
+            "en": "Standard"
+          },
+          "price": "149.00",
+          "currency": "SAR",
+          "period": "once",
+          "note": "التسليم خلال 4 أيام / delivery in 4 days"
+        },
+        {
+          "id": "express",
+          "name": {
+            "ar": "مستعجلة",
+            "en": "Express"
+          },
+          "price": "199.00",
+          "currency": "SAR",
+          "period": "once",
+          "note": "التسليم خلال 24 ساعة / delivery in 24 h"
+        }
+      ],
+      "api": {
+        "rest": "https://lahnak.emm.sa/api/v1",
+        "docs": "https://lahnak.emm.sa/api/docs",
+        "mcp": "https://lahnak.emm.sa/mcp",
+        "gateway": "https://mcp.emm.sa/mcp"
+      }
+    },
+    {
+      "slug": "aun",
+      "name": {
+        "ar": "عون",
+        "en": "Aun"
+      },
+      "category": "الوكلاء",
+      "url": "https://aun.emm.sa",
+      "billing": "limited",
+      "tagline": {
+        "ar": "مساعد شخصي على واتساب — جمهور محدود حالياً",
+        "en": "Personal WhatsApp agent — limited audience"
+      },
+      "plans": [],
+      "api": {
+        "rest": "https://aun.emm.sa/api/v1",
+        "docs": "https://aun.emm.sa/api/docs",
+        "mcp": "https://aun.emm.sa/mcp",
+        "gateway": "https://mcp.emm.sa/mcp"
+      }
+    },
+    {
+      "slug": "pay",
+      "name": {
+        "ar": "إم باي",
+        "en": "emm-pay"
+      },
+      "category": "المدفوعات",
+      "url": "https://pay.emm.sa",
+      "billing": "internal",
+      "tagline": {
+        "ar": "بوابة الدفع الداخلية (StreamPay) — رسوم حسب تسعيرة المزود",
+        "en": "Internal payment gateway (StreamPay) — provider pass-through fees"
+      },
+      "plans": [
+        {
+          "id": "fees",
+          "name": {
+            "ar": "رسوم",
+            "en": "Fees"
+          },
+          "price": "quote",
+          "currency": "SAR",
+          "period": "quote",
+          "note": "مدى 1% / بطاقات 2.75% + 1 ر.س + 15% ضريبة على الرسوم (تسعيرة Stream) — mada 1% / cards 2.75% + SAR 1 + 15% VAT on fees"
+        }
+      ],
+      "api": {
+        "rest": "https://pay.emm.sa/api/v1",
+        "docs": "https://pay.emm.sa/api/docs",
+        "mcp": "https://pay.emm.sa/mcp",
+        "gateway": "https://mcp.emm.sa/mcp"
+      }
+    }
+  ],
+  "shop": {
+    "url": "https://emm.sa/shop",
+    "catalog_json": "https://emm.sa/shop/catalog.json",
+    "agent_api": "https://emm.sa/shop/agent-api.txt",
+    "delivery": {
+      "ar": "التسليم: رابط تحميل فوري بعد الدفع (صالح 72 ساعة)",
+      "en": "Delivery: instant download link after payment (valid 72 hours)"
+    },
+    "products": [
+      {
+        "sku": "cv-templates",
+        "title": "حزمة السير الذاتية السعودية — 5 نماذج ATS جاهزة",
+        "price": "29.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/cv-templates",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=cv-templates"
+      },
+      {
+        "sku": "umrah-companion",
+        "title": "🕋 رفيق العمرة — دليل المناسك والأدعية والتجهيز",
+        "price": "35.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/umrah-companion",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=umrah-companion"
+      },
+      {
+        "sku": "agent-labor-rules",
+        "title": "قواعد سوق العمل السعودي JSON — تأمينات ونيتقات ونهاية خدمة",
+        "price": "35.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/agent-labor-rules",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=agent-labor-rules"
+      },
+      {
+        "sku": "zatca-templates",
+        "title": "قوالب فواتير زاتكا (3 نماذج + دليل)",
+        "price": "39.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/zatca-templates",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=zatca-templates"
+      },
+      {
+        "sku": "agent-zatca-rules",
+        "title": "قواعد زاتكا التقنية JSON — فوترة وغرامات وQR لمطورين ووكلاء",
+        "price": "39.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/agent-zatca-rules",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=agent-zatca-rules"
+      },
+      {
+        "sku": "agent-setup-kb",
+        "title": "قاعدة معرفة تأسيس الأعمال السعودية MD — جاهزة للـ RAG ووكلاء",
+        "price": "39.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/agent-setup-kb",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=agent-setup-kb"
+      },
+      {
+        "sku": "contracts-pack",
+        "title": "حزمة عقود الأعمال السعودية (4 نماذج + Word)",
+        "price": "49.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/contracts-pack",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=contracts-pack"
+      },
+      {
+        "sku": "etimad-guide",
+        "title": "دليل منصة اعتماد — الفوز بالعقود الحكومية",
+        "price": "49.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/etimad-guide",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=etimad-guide"
+      },
+      {
+        "sku": "freelancer-toolkit",
+        "title": "حزمة المستقل الشاملة — عقود + فواتير + أدلة (تحديث شهري)",
+        "price": "49.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/freelancer-toolkit",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=freelancer-toolkit"
+      },
+      {
+        "sku": "agent-saudi-data",
+        "title": "حزمة بيانات السعودية للمطورين — JSON مهيكلة (مدن، أنشطة، أجازات)",
+        "price": "49.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/agent-saudi-data",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=agent-saudi-data"
+      },
+      {
+        "sku": "business-setup-guide",
+        "title": "دليل تأسيس منشأة في السعودية — خطوة بخطوة",
+        "price": "59.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/business-setup-guide",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=business-setup-guide"
+      },
+      {
+        "sku": "startup-bundle",
+        "title": "حزمة الشركة الناشئة — عقود + فواتير زاتكا + دليل تأسيس + دليل اعتماد",
+        "price": "99.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/startup-bundle",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=startup-bundle"
+      },
+      {
+        "sku": "agent-mega-pack",
+        "title": "حزمة الوكلاء الكبرى — 4 حزم بيانات JSON/MD في ملف واحد",
+        "price": "119.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/agent-mega-pack",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=agent-mega-pack"
+      },
+      {
+        "sku": "super-bundle",
+        "title": "الحزمة الشاملة — كل منتجات المتجر (7 أدلة PDF + حزمة الوكلاء)",
+        "price": "199.00",
+        "currency": "SAR",
+        "landing_page": "https://emm.sa/shop/p/super-bundle",
+        "checkout_url": "https://emm.sa/shop/checkout?sku=super-bundle"
+      }
+    ]
+  },
+  "aiops": {
+    "url": {
+      "ar": "https://emm.sa/ar/ai-ops",
+      "en": "https://emm.sa/en/ai-ops"
+    },
+    "plans": [
+      {
+        "id": "basic",
+        "name": {
+          "ar": "الخطة الأساسية",
+          "en": "Basic plan"
+        },
+        "price": "500.00",
+        "currency": "SAR",
+        "period": "month"
+      },
+      {
+        "id": "growth",
+        "name": {
+          "ar": "خطة النمو",
+          "en": "Growth plan"
+        },
+        "price": "1500.00",
+        "currency": "SAR",
+        "period": "month"
+      }
+    ],
+    "packages": [
+      {
+        "id": "whatsapp-agent",
+        "name": {
+          "ar": "وكيل الواتساب الذكي",
+          "en": "WhatsApp AI Agent"
+        },
+        "setup": "1500.00",
+        "from_monthly": "500.00",
+        "currency": "SAR",
+        "note": "setup fee quoted per project"
+      },
+      {
+        "id": "automation",
+        "name": {
+          "ar": "أتمتة الأعمال — عقد شهري",
+          "en": "Business Automation Retainer"
+        },
+        "setup": "3000.00",
+        "from_monthly": "1000.00",
+        "currency": "SAR",
+        "note": "setup fee quoted per project"
+      },
+      {
+        "id": "local-ai",
+        "name": {
+          "ar": "الذكاء المحلي — استشارات وتشغيل",
+          "en": "Local AI — Consulting & Operations"
+        },
+        "setup": "6000.00",
+        "from_monthly": "2500.00",
+        "currency": "SAR",
+        "note": "setup fee quoted per project"
+      }
+    ]
+  },
+  "agents": {
+    "llms_txt": "https://emm.sa/llms.txt",
+    "llms_full": "https://emm.sa/llms-full.txt",
+    "page": "https://emm.sa/agents",
+    "mcp": "https://emm.sa/mcp",
+    "openapi": "https://emm.sa/api/v1/openapi.json"
+  }
+}
