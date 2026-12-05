@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "sa.emm/mcp",
+  "description": "EMM Saudi Arabia MCP gateway: service catalogue, SAR prices, competitor price compare, live status",
+  "repository": {
+    "url": "https://github.com/Eng-Omar-Alkatheri/emm-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://mcp.emm.sa",
+  "icons": [
+    {
+      "src": "https://mcp.emm.sa/favicon.ico"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.emm.sa/mcp"
+    }
+  ]
+}
